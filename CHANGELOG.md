@@ -1,3 +1,8 @@
+# 2.0.70 / 2026-12-05
+
+### :tada: Enhancements
+- Updated dependencies: axios, globals, prettier
+
 # 2.0.69 / 2026-11-28
 
 ### :tada: Enhancements
