@@ -1,3 +1,8 @@
+# 2.0.72 / 2026-12-19
+
+### :tada: Enhancements
+- Updated dependencies: prettier, tsx, typescript-eslint
+
 # 2.0.71 / 2026-12-12
 
 ### :tada: Enhancements
