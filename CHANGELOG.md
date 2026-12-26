@@ -1,3 +1,9 @@
+# 2.0.73 / 2026-12-26
+
+### :tada: Enhancements
+- Updated dependencies: axios and others, closing the known vulnerabilities in the development tools
+- Added CodeQL analysis
+
 # 2.0.72 / 2026-12-19
 
 ### :tada: Enhancements
